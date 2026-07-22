@@ -1,0 +1,257 @@
+body h2 {
+    font-size: 40px;
+    font-family: 'Trebuchet MS';
+    font-weight: bold;
+}
+body h3 {
+    font-family: 'Trebuchet MS';
+    font-weight: bold;
+    margin-top: 50px;
+}
+body p {
+    font-size: 17px;
+}
+@media (max-width: 992px) {
+    .navbar .container {
+        flex-wrap: nowrap;
+        display: flex;
+        justify-content: space-between;
+    }
+    .navbar-collapse {
+        flex-grow: 0;
+        justify-content: flex-end;
+    }
+    .navbar .form-inline {
+        flex-grow: 1;
+        margin-right: 15px;
+    }
+    .navbar .form-inline .btn {
+        margin-left: 10px;
+    }
+    .navbar-nav {
+        flex-direction: row;
+    }
+    .navbar-nav .nav-item {
+        margin-left: 15px;
+    }
+}
+.navbar .form-inline {
+    margin-right: 20px;
+}
+.carousel-item {
+    height: 500px;
+    background: black;
+    color: white;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+}
+.overlay-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.3;
+}
+.carousel-item.center .container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-bottom: 100px;
+    text-align: center;
+}
+.carousel-item.left .container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-bottom: 100px;
+    padding-left: 100px;
+    text-align: left;
+}
+.filter-dropdown {
+    display: none;
+    position: absolute;
+    background-color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 300px;
+    top: 50px; /* Adjust according to the search button's position */
+    left: 0;
+    z-index: 1000;
+}
+.filter-dropdown h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.filter-dropdown p {
+    margin-bottom: 5px;
+}
+.carousel-inner {
+    position: relative;
+}
+.service-info {
+    background-color: #000000;
+    padding: 50px;
+    padding-top: 100px;
+}
+.service-item {
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.service-item i {
+    color: white;
+    font-size: 80px; 
+    margin-bottom: 20px;
+}
+.service-item h5 {
+    color: white;
+    font-size: 20px; 
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background: darkturquoise;
+}
+
+.card{
+    margin-bottom:20px;
+    border:none;
+}
+
+.box {
+    height: 500px;
+    width: 600px;
+    padding: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: #191919;
+    ;
+    text-align: center;
+    transition: 0.25s;
+    margin-top: 100px
+}
+
+.box input[type="text"],
+.box input[type="password"] {
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #3498db;
+    padding: 10px 10px;
+    width: 250px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 0.25s
+}
+
+.box h1 {
+    color: white;
+    text-transform: uppercase;
+    font-weight: 500
+}
+
+.box input[type="text"]:focus,
+.box input[type="password"]:focus {
+    width: 300px;
+    border-color: #2ecc71
+}
+
+.box input[type="submit"] {
+    border: 0;
+    background: none;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    border: 2px solid #2ecc71;
+    padding: 14px 40px;
+    outline: none;
+    color: white;
+    border-radius: 24px;
+    transition: 0.25s;
+    cursor: pointer
+}
+
+.box input[type="submit"]:hover {
+    background: #2ecc71
+}
+
+.forgot {
+    text-decoration: underline
+}
+
+ul.social-network {
+    list-style: none;
+    display: inline;
+    margin-left: 0 !important;
+    padding: 0
+}
+
+ul.social-network li {
+    display: inline;
+    margin: 0 5px
+}
+
+.social-network a.icoFacebook:hover {
+    background-color: #3B5998
+}
+
+.social-network a.icoTwitter:hover {
+    background-color: #33ccff
+}
+
+.social-network a.icoGoogle:hover {
+    background-color: #BD3518
+}
+
+.social-network a.icoFacebook:hover i,
+.social-network a.icoTwitter:hover i,
+.social-network a.icoGoogle:hover i {
+    color: #fff
+}
+
+a.socialIcon:hover,
+.socialHoverClass {
+    color: #44BCDD
+}
+
+.social-circle li a {
+    display: inline-block;
+    position: relative;
+    margin: 0 auto 0 auto;
+    border-radius: 50%;
+    text-align: center;
+    width: 50px;
+    height: 50px;
+    font-size: 20px
+}
+
+.social-circle li i {
+    margin: 0;
+    line-height: 50px;
+    text-align: center
+}
+
+.social-circle li a:hover i,
+.triggeredHover {
+    transform: rotate(360deg);
+    transition: all 0.2s
+}
+
+.social-circle i {
+    color: #fff;
+    transition: all 0.8s;
+    transition: all 0.8s
+}

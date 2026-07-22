@@ -1,0 +1,593 @@
+/* body {
+    font-family: Arial, sans-serif;
+} */
+/* .navbar .search-bar {
+    width: 20px;
+} */
+.card-booking{
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border: 1rem;
+    position: absolute;
+    left: 35%;
+    top: 15%;
+    box-shadow: 0px 0px 50px 0px rgba(0, 100, 100, 100.5);
+    margin-top: 5vh;
+
+}
+
+#price{
+    font-size: 1rem;
+    margin-left: 40%;
+    padding: 1vh;
+    margin-top: -4%;
+    background-color: rgba(0, 100, 100, 100.5);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    border-color:rgba(0, 100, 100, 100.5) ;
+    
+
+}
+#price:hover{
+    background-color: white;
+    color: rgba(0, 100, 100, 100.5);
+    transition: 0.3s;
+    border-color:rgba(0, 100, 100, 100.5) ;
+}
+#caption{
+    margin-left: 2%;
+    font-family: fantasy;
+    margin-top: 0.5%;
+
+}
+.cntainer h2{
+    text-align: center;
+}
+.card {
+    transition: box-shadow 0.3s ease;
+}
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.card-booking:hover{
+    transform: scale(1.15);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.card-booking .btn-primary{
+    margin-bottom: 10px;
+}
+
+#payment{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 2%;
+    font-size: 4rem;
+    text-shadow:rgba(0, 100, 100, 100.5);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    color:rgba(0, 100, 100, 100.5) ;
+
+
+}
+
+
+
+
+.price_plan_area {
+    position: relative;
+    z-index: 1;
+    background-color: #f5f5ff;
+}
+
+.single_price_plan {
+    position: relative;
+    z-index: 1;
+    border-radius: 0.5rem 0.5rem 0 0;
+    -webkit-transition-duration: 500ms;
+    transition-duration: 500ms;
+    margin-bottom: 50px;
+    background-color: #ffffff;
+    padding: 3rem 4rem;
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .single_price_plan {
+        padding: 3rem;
+    }
+}
+@media only screen and (max-width: 575px) {
+    .single_price_plan {
+        padding: 3rem;
+    }
+}
+.single_price_plan::after {
+    position: absolute;
+    content: "";
+    background-image: url("https://bootdey.com/img/half-circle-pricing.png");
+    background-repeat: repeat;
+    width: 100%;
+    height: 17px;
+    bottom: -17px;
+    z-index: 1;
+    left: 0;
+}
+.single_price_plan .title {
+    text-transform: capitalize;
+    -webkit-transition-duration: 500ms;
+    transition-duration: 500ms;
+    margin-bottom: 2rem;
+}
+.single_price_plan .title span {
+    color: #ffffff;
+    padding: 0.2rem 0.6rem;
+    font-size: 12px;
+    text-transform: uppercase;
+    background-color: #2ecc71;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    border-radius: 0.25rem;
+}
+.single_price_plan .title h3 {
+    font-size: 1.25rem;
+}
+.single_price_plan .title p {
+    font-weight: 300;
+    line-height: 1;
+    font-size: 14px;
+}
+.single_price_plan .title .line {
+    width: 80px;
+    height: 4px;
+    border-radius: 10px;
+    background-color: #3f43fd;
+}
+.single_price_plan .price {
+    margin-bottom: 1.5rem;
+}
+.single_price_plan .price h4 {
+    position: relative;
+    z-index: 1;
+    font-size: 2.4rem;
+    line-height: 1;
+    margin-bottom: 0;
+    color: #3f43fd;
+    display: inline-block;
+}
+.single_price_plan .description {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+.single_price_plan .description p {
+    line-height: 16px;
+    margin: 0;
+    padding: 10px 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -ms-grid-row-align: center;
+    align-items: center;
+}
+.single_price_plan .description p i {
+    color: #2ecc71;
+    margin-right: 0.5rem;
+}
+.single_price_plan .description p .lni-close {
+    color: #e74c3c;
+}
+.single_price_plan.active,
+.single_price_plan:hover,
+.single_price_plan:focus {
+    -webkit-box-shadow: 0 6px 50px 8px rgba(21, 131, 233, 0.15);
+    box-shadow: 0 6px 50px 8px rgba(21, 131, 233, 0.15);
+}
+.single_price_plan .side-shape img {
+    position: absolute;
+    width: auto;
+    top: 0;
+    right: 0;
+    z-index: -2;
+}
+
+.section-heading h3 {
+    margin-bottom: 1rem;
+    font-size: 3.125rem;
+    letter-spacing: -1px;
+}
+
+.section-heading p {
+    margin-bottom: 0;
+    font-size: 1.25rem;
+}
+
+.section-heading .line {
+    width: 120px;
+    height: 5px;
+    margin: 30px auto 0;
+    border-radius: 6px;
+    background: #2d2ed4;
+
+    background: linear-gradient(to right, #e24997, #2d2ed4);
+} 
+
+
+
+
+
+
+
+
+
+
+#head-event{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 2%;
+    font-size: 4rem;
+    text-shadow:rgba(0, 100, 100, 100.5);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    color:rgba(0, 100, 100, 100.5) ;
+    margin-top: 5vh;
+    
+
+
+
+}
+input{
+    display: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+
+}
+
+label{
+    height: 50px;
+    border-color:rgba(0, 100, 100, 100.5) ;
+    
+
+
+    
+}
+#formFile{
+    width: 48vh;
+    margin-top: -4vh;
+    border-color:rgba(0, 100, 100, 100.5) ;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:rgba(0, 100, 100, 100.5) ;
+    
+
+}
+#picture-file{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10%;
+    font-size: 2rem;
+    text-shadow:rgba(0, 100, 100, 100.5);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    color:rgba(0, 100, 100, 100.5) ;
+
+}
+#small{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1rem;
+    margin-top: 2vh;
+    color:rgba(0, 100, 100, 100.5) ;
+}
+#select{
+    margin-top: 1vh;
+    color:rgba(0, 100, 100, 100.5) ;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+    
+}
+#submit{
+    font-size: 1rem;
+    margin-left: 40%;
+    padding: 1vh;
+    margin-top: -4%;
+    background-color: rgba(0, 100, 100, 100.5);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    border-color:rgba(0, 100, 100, 100.5) ;
+    margin-top: 2vh;
+}
+#submit:hover{
+    background-color: white;
+    color: rgba(0, 100, 100, 100.5);
+    transition: 0.3s;
+    border-color:rgba(0, 100, 100, 100.5) ;
+}
+#img-event{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+#event{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 4%;
+    font-size: 4rem;
+    text-shadow:rgba(0, 100, 100, 100.5);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    color:white ;
+    z-index: 2;
+
+    
+}
+.card-event{
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border: 1rem;
+    position: absolute;
+    left: 31%;
+    top: 8%;
+    box-shadow: 5px 5px 100px 50px rgba(255, 255, 255, 0.7);
+    margin-top: 12rem;
+    z-index: 2;
+
+   
+}
+.card-event:hover{
+    transform: scale(1.15);
+    transition: 0.5s;
+    cursor: pointer;
+    box-shadow: 5px 10px 1000px 100px rgba(255, 255, 255, 0.7);
+
+    
+}
+
+
+
+        body h2 {
+            font-size: 40px;
+            font-family: 'Trebuchet MS';
+            font-weight: bold;
+        }
+        body h3 {
+            font-family: 'Trebuchet MS';
+            font-weight: bold;
+            margin-top: 50px;
+        }
+        body p {
+            font-size: 17px;
+        }
+        @media (max-width: 992px) {
+            .navbar .container {
+                flex-wrap: nowrap;
+                display: flex;
+                justify-content: space-between;
+            }
+            .navbar-collapse {
+                flex-grow: 0;
+                justify-content: flex-end;
+                position: absolute; /* Position the menu relative to the navbar */
+                right: 0; /* Align to the right of the screen */
+                top: 100%; /* Position it below the navbar */
+                width: 100%; /* Make sure it spans the full width */
+                background-color: #fff; /* Ensure it has a background color */
+                z-index: 1000; /* Ensure it stays above other content */
+            }
+            .navbar .form-inline {
+                flex-grow: 1;
+                margin-right: 15px;
+            }
+            .navbar .form-inline .btn {
+                margin-left: 10px;
+            }
+            .navbar-nav {
+                flex-direction: column; /* Stack menu items vertically */
+                width: 100%; /* Make sure the menu items span the full width */
+            }
+            .navbar-nav .nav-item {
+                margin-left: 0; /* Remove left margin for full-width items */
+                text-align: center; /* Center align text within each item */
+            }
+        }
+        .filter-dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            width: 300px;
+            top: 50px; /* Adjust according to the search button's position */
+            left: 0;
+            z-index: 1000;
+        }
+        .filter-dropdown h5 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .filter-dropdown p {
+            margin-bottom: 5px;
+        }
+        .carousel-item {
+            height: 500px;
+            background: black;
+            color: white;
+            position: relative;
+            background-position: center;
+            background-size: cover;
+        }
+        .overlay-image {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            top: 0;
+            background-position: center;
+            background-size: cover;
+            opacity: 0.3;
+        }
+        .carousel-item.center .container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding-bottom: 100px;
+            text-align: center;
+        }
+        .carousel-item.left .container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding-bottom: 100px;
+            padding-left: 100px;
+            text-align: left;
+        }
+        .carousel-item.left .container p {
+            text-align: left;
+        }
+        .carousel-inner {
+            position: relative;
+        }
+        .service-info {
+            background-color: #000000;
+            padding: 50px;
+            padding-top: 100px;
+        }
+        .service-item {
+            color: white;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .service-item i {
+            color: white;
+            font-size: 80px; 
+            margin-bottom: 20px;
+        }
+        .service-item h5 {
+            color: white;
+            font-size: 20px; 
+        }
+        .slide p {
+            text-align: center;
+            padding: 0 50px;
+        }
+        .slider-container {
+            max-width: 1200px;
+            margin: auto;
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+        .slider-item {
+            display: inline-block;
+            position: relative;
+            width: 300px;
+            margin-top: 10px;
+            margin-left: 18px;
+            margin-right: 18px;
+            margin-bottom: 25px;
+            transition: transform 0.3s ease-in-out;
+        }
+        .slider-item img {
+            width: 100%;
+            border-radius: 0px;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .slider-item img:hover {
+            transform: scale(1.05);
+            filter: brightness(50%); 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+        }
+        .slider-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            color: rgb(255, 255, 255);
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 30px;
+            font-weight: 500;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .slider-item:hover .slider-caption {
+            opacity: 1;
+        }
+        .about-us-text {
+            background-color: #000000;
+            padding: 20px 50px;
+        }
+        .about-section {
+            padding: 50px 150px;
+        }
+        .about-section h2 {
+            color: white;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .about-section p {
+            line-height: 25px;
+            color: white;
+        }
+        .about-section h2 span {
+            color: rgb(0, 195, 195);
+            font-style: italic;
+            text-decoration: underline;
+        }
+        .about-section .btn-primary {
+            background-color: rgb(0, 195, 195);
+            border-radius: 0;
+            border: none;
+            font-weight: 500;
+            margin-bottom: 20px;
+            margin-right: 20px;
+            
+        }
+        .about-section .btn-outline-primary {
+            background-color: #000000;
+            border-color: rgb(0, 195, 195);
+            color: rgb(0, 195, 195);
+            border-radius: 0;
+            font-weight: 500;
+            margin-bottom: 20px;
+            margin-right: 20px;
+        }
+        .about-section .btn-outline-primary:hover {
+            background-color: rgb(0, 195, 195);
+            color: #fff;
+        }
+        .rounded-circle-custom {
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); 
+            border: 4px solid #fff; 
+        }
+
+    /* Media Queries for about us responsiveness */
+    @media (max-width: 768px) {
+        .about-section {
+            padding: 30px 15px;
+        }
+        .about-us-text {
+            padding: 15px;
+        }
+        .rounded-circle-custom {
+            width: 80%; 
+            max-width: 500px; 
+            margin-bottom: 20px;
+            height: auto;
+        }
+        .about-section .btn-primary,
+        .about-section .btn-outline-primary {
+            margin-bottom: 10px;
+            margin-right: 0;
+            display: block;
+            width: 100%;
+        }
+    }

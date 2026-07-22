@@ -1,0 +1,40 @@
+/* Footer Styles
+.footer {
+    background-color: rgb(205, 205, 205);
+    padding: 40px 0;
+}
+
+.footer h5 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer .nav-link {
+    color: #333;
+}
+
+.footer .nav-link:hover {
+    color: #007bff;
+}
+
+.footer .form-control {
+    margin-bottom: 10px;
+}
+
+.footer .btn-dark {
+    margin-top: 10px;
+}
+
+.footer .social-icons i {
+    font-size: 30px;
+    color: #333;
+}
+
+.footer .social-icons i:hover {
+    color: #007bff;
+}
+
+.footer .copy-right {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+} */

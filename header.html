@@ -1,0 +1,148 @@
+
+<style>
+        @media (max-width: 992px) {
+            .navbar .container {
+                flex-wrap: nowrap;
+                display: flex;
+                justify-content: space-between;
+            }
+            .navbar-collapse {
+                flex-grow: 0;
+                justify-content: flex-end;
+                position: absolute; 
+                right: 0; 
+                top: 100%; 
+                width: 100%; 
+                background-color: #fff; 
+                z-index: 1000; 
+            }
+            .navbar .form-inline {
+                flex-grow: 1;
+                margin-right: 15px;
+            }
+            .navbar .form-inline .btn {
+                margin-left: 10px;
+            }
+            .navbar-nav {
+                flex-direction: column; 
+                width: 100%; 
+            }
+            .navbar-nav .nav-item {
+                margin-left: 0; 
+                text-align: center; 
+            }
+        }
+        .filter-dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            width: 300px;
+            top: 50px; 
+            left: 0;
+            z-index: 1000;
+        }
+        .filter-dropdown h5 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .filter-dropdown p {
+            margin-bottom: 5px;
+        } 
+</style>
+
+<!-- Navigation bar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="home.php"><img src="images/logo.png" alt="Eventure Logo" style="height: 40px;"></a>
+            <form class="d-flex ms-auto form-inline position-relative">
+                <input class="form-control me-2" type="search" placeholder="Search Events" aria-label="Search" id="search-input">
+                <button class="btn btn-outline-dark" type="button" id="toggle-filter">Search</button>
+                <div id="category-filter" class="filter-dropdown">
+                    <h5>Filter by:</h5>
+                    <p>Date: <input type="date" class="form-control"></p>
+                    <p>Location: <input type="text" class="form-control" placeholder="Enter location"></p>
+                    <p>Category:</p>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="category1">
+                        <label class="form-check-label" for="category1">Concerts</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="category2">
+                        <label class="form-check-label" for="category2">Festivals</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="category3">
+                        <label class="form-check-label" for="category3">Workshops</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="category4">
+                        <label class="form-check-label" for="category4">Fairs</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="category5">
+                        <label class="form-check-label" for="category5">Arts</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="category7">
+                        <label class="form-check-label" for="category7">Others</label>
+                    </div>
+                </div>
+            </form>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.php">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="event-listings.php">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="host-events.php">Host Event</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.php">Register</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.php">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.php">Profile</a></li>
+                </ul>
+            </div>
+        </div>
+</nav> <!-- Navigation bar -->
+
+<script>
+        document.getElementById('search-input').addEventListener('click', function() {
+            var filterDropdown = document.getElementById('category-filter');
+            // Toggle the display of the filter dropdown
+            if (filterDropdown.style.display === 'none' || filterDropdown.style.display === '') {
+                filterDropdown.style.display = 'block';
+            } else {
+                filterDropdown.style.display = 'none';
+            }
+        });
+        document.addEventListener('click', function(event) {
+            var filterDropdown = document.getElementById('category-filter');
+            var searchInput = document.getElementById('search-input');
+            // Hide the filter dropdown if clicked outside of it
+            if (!filterDropdown.contains(event.target) && !searchInput.contains(event.target)) {
+                filterDropdown.style.display = 'none';
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get the current URL path (e.g., 'home.html')
+            var currentPath = window.location.pathname.split('/').pop();
+
+            // Get all nav links
+            var navLinks = document.querySelectorAll('.nav-link');
+
+            // Loop through nav links to find the one that matches the current URL path
+            navLinks.forEach(function(link) {
+                if (link.getAttribute('href') === currentPath) {
+                    link.style.fontWeight = 'bold'; 
+                    link.style.textDecoration = 'underline';
+                    link.style.color = 'rgb(0, 195, 195)'; 
+                    link.style.borderRadius = '5px'; 
+                    link.style.fontSize = '17px'
+                }
+            });
+        });
+</script> 
+
+

@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# PHP / local server
+*.log
+vendor/
+
+# Env / secrets (if you ever add a DB config file)
+.env
+config.php
